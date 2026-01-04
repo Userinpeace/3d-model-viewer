@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Model Viewer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="body-loading">
+  <nav class="main-nav">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <header id="main-header">
+    <h1 class="header-glow"><> Hello Welcome! <></h1>
+  </header>
+  <main>
+    <div id="container3D"></div>
+    <section id="home" class="section-card active">
+      <h2>Welcome</h2>
+      <p>
+        Step into a universe of creativity and code.<br>
+        Explore interactive 3D worlds, innovative projects, and a passion for digital artistry.<br>
+        <strong>Scroll, click, and discover what’s possible!</strong>
+      </p>
+    </section>
+    <section id="work" class="section-card">
+      <h2>Work / Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <h3>Project One</h3>
+          <p>Short description of your project.</p>
+        </div>
+        <div class="project-card">
+          <h3>Project Two</h3>
+          <p>Short description of your project.</p>
+        </div>
+        <!-- Add more project cards as needed -->
+      </div>
+    </section>
+    <section id="about" class="section-card">
+      <h2>About</h2>
+      <p>Write a creative, engaging introduction about yourself or your team here.</p>
+    </section>
+    <section id="contact" class="section-card">
+      <h2>Contact</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+  <script>
+  document.body.classList.remove('body-loading');
+  </script>
+  <script type="module" src="main.js"></script>
+  <script>
+  // Show only the Home section by default
+  document.querySelectorAll('.section-card').forEach(s => s.classList.remove('active'));
+  document.getElementById('home').classList.add('active');
+
+  // Listen for nav clicks
+  document.querySelectorAll('.main-nav a').forEach(link => {
+    link.addEventListener('click', function(e) {
+      const target = this.getAttribute('href').replace('#', '');
+      document.querySelectorAll('.section-card').forEach(s => s.classList.remove('active'));
+      document.getElementById(target).classList.add('active');
+      // Trigger world rotation
+      if (window.triggerWorldRotation) window.triggerWorldRotation();
+      e.preventDefault();
+    });
+  });
+  </script>
+</body>
+</html>

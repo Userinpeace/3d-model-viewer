@@ -1,0 +1,76 @@
+🌌 Interactive 3D Model Viewer with Night Sky Effects | Three.js WebGL Project
+
+✨ Experience a stunning 3D web application featuring an interactive model viewer set in a beautiful cosmic night sky environment!
+
+🎯 PROJECT FEATURES:
+• Interactive 3D model viewing with GLTF support
+• Beautiful night sky with 80+ twinkling stars
+• Animated shooting stars and comets
+• Floating particle effects
+• Smooth orbit controls (mouse drag, zoom, pan)
+• Responsive navigation interface
+• Professional lighting system
+• Real-time rendering with WebGL
+
+🛠️ TECHNOLOGIES USED:
+• Three.js r155 - 3D graphics library
+• WebGL - Hardware-accelerated rendering
+• GLTF Loader - 3D model format support
+• Orbit Controls - Interactive camera movement
+• Vanilla JavaScript (ES6 Modules)
+• HTML5 & CSS3
+
+🎨 VISUAL EFFECTS:
+✨ Dynamic star field with color variations
+🌠 Procedural shooting stars
+☄️ Meteor showers with glowing trails
+💫 Floating sparkle particles
+🌍 Atmospheric lighting and shadows
+
+📂 GITHUB REPOSITORY:
+[Add your GitHub link here]
+
+🎓 PERFECT FOR:
+• Learning Three.js and WebGL
+• Portfolio projects
+• Web development students
+• 3D graphics enthusiasts
+• Interactive web experiences
+
+💻 HOW TO RUN:
+1. Clone the repository
+2. Start a local server: python -m http.server 8000
+3. Open http://localhost:8000 in your browser
+4. Interact with mouse: drag to rotate, wheel to zoom
+
+⚡ KEY HIGHLIGHTS:
+• No framework dependencies - pure Three.js
+• Clean, well-structured code
+• Easy to customize and extend
+• Optimized performance
+• Cross-browser compatible
+
+📝 CODE STRUCTURE:
+- index.html - Main application page
+- main.js - 3D scene logic and animations
+- style.css - Styling and layout
+- libs/ - Three.js, GLTFLoader, OrbitControls
+- 3dpea.com_model/ - 3D model assets
+
+🔗 USEFUL LINKS:
+Three.js: https://threejs.org/
+WebGL: https://www.khronos.org/webgl/
+
+👨‍💻 ABOUT THE PROJECT:
+This project demonstrates modern web development with 3D graphics, showcasing how to create immersive visual experiences directly in the browser without plugins. Perfect for developers looking to learn interactive 3D web development!
+
+📌 TAGS:
+#threejs #webgl #javascript #3d #webdevelopment #interactive #coding #programming #webdesign #frontend #opensource #portfolio #tutorial #nightsky #space #visualization
+
+🔔 SUBSCRIBE for more web development tutorials and projects!
+💬 Comment below if you have questions or suggestions!
+👍 Like if you found this helpful!
+
+---
+© 2026 - Open Source Project
+Feel free to fork, modify, and use in your own projects!
